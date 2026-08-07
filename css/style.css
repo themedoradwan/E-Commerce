@@ -1672,6 +1672,79 @@ input:checked + .slider-round:before {
   }
 }
 
+@media (max-width: 640px) {
+  .modal-backdrop {
+    padding: 0.75rem;
+  }
+
+  /* Checkout Form Modal Responsive */
+  .checkout-modal-card {
+    padding: 1.5rem 1.25rem;
+    max-height: 92vh;
+  }
+
+  .checkout-heading {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr; /* Stack First Name, Last Name, City, Zip vertically */
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+
+  .form-input {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.9rem;
+  }
+
+  .payment-methods {
+    grid-template-columns: 1fr; /* Stack payment methods vertically on mobile */
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .payment-option {
+    padding: 0.65rem;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  /* Order Receipt Modal Responsive */
+  .receipt-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .receipt-check-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 1rem;
+  }
+
+  .receipt-check-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .receipt-title {
+    font-size: 1.35rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .receipt-order-id {
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+  }
+}
+
 @media (max-width: 580px) {
   .header-wrapper {
     height: 64px;
@@ -1698,3 +1771,19 @@ input:checked + .slider-round:before {
     justify-content: space-between;
   }
 }
+
+@media (max-width: 400px) {
+  .checkout-modal-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .receipt-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .btn-checkout {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+}
+
